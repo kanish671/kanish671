@@ -14,10 +14,12 @@
 <br/>
 <br/>
 
-![](https://visitor-badge.glitch.me/badge?page_id=kanish671.kanish671)
-
 
 🔭 I’m currently working at ImmoScout24
+🔍 I work as a Product Engineer in the Search platform
+
+
+<img width="18px" height="18px" alt="search technology image" src="https://github.com/user-attachments/assets/1972cf9b-fa9c-4f07-81d4-871476dfda51" /> Opensearch, AWS
 
 💬 Ask me about anything, I would be happy to help
 
