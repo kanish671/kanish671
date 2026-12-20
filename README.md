@@ -16,6 +16,7 @@
 
 
 🔭 I’m currently working at ImmoScout24
+
 🔍 I work as a Product Engineer in the Search platform
 
 
